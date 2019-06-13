@@ -4,4 +4,4 @@ Temporarily allow scripts in one PowerShell Window
 
 bypass execution policy to run script
 
-    `powershell -executionpolicy bypass -file .\freespace.ps1  ` 
+    `powershell -executionpolicy bypass -file .\freespace.ps1` 
